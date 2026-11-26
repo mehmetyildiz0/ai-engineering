@@ -1,0 +1,18 @@
+# Secrets: never publish API keys
+.env
+.env.*
+
+# Python environment and caches (recreated locally, not shared)
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Mac and editor files
+.DS_Store
+.vscode/
+
+# Data that may be large or private
+data/raw/
+*.sqlite
