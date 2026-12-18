@@ -1,0 +1,8 @@
+anthropic
+pandas
+numpy
+matplotlib
+pymupdf
+openpyxl
+jupyter
+pytest
